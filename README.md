@@ -2,6 +2,8 @@
 
 A standalone Lean 4 slice of an effective ABC theorem and its relative number-field form, extracted from [constantterm/gln](https://github.com/constantterm/gln) at commit `9924a353b78b2920c20fdf585ae0e302d6206451` (Apache 2.0), plus a short kernel-checked bridge, `abc_textbook`, from `AbcNumberFields.abcQEff` to the textbook statement `AbcFoundations.AbcConjecture`.
 
+**Video walkthrough (21 min):** [We Opened the 18-Million-Line Riemann Hypothesis Proof](https://youtu.be/dQ7SHth0qjs) on Folded Vector (covers this ABC slice and its 16 downstream consequences).
+
 The proof is gln's. The bridge, verification files, scripts and docs are ours (see [NOTICE](NOTICE)).
 
 | Target | gln files | gln lines | DAG height | External imports |
@@ -39,6 +41,7 @@ Needs `elan` and `git`. The toolchain is pinned in `lean-toolchain`.
 ```bash
 lake exe cache get              # prebuilt Mathlib
 lake build +VerifySlice         # effective ABC + bridge, prints the axioms
+lake build Examples             # 16 unconditional consequences on top of abc_textbook
 lake build VerifyRelative       # relative form, prints the axioms
 
 python3 -I scripts/audit_escapes.py --root . --target-theorem abcRelative
@@ -104,7 +107,7 @@ Textual escape-hatch scan: 0 forbidden hits in both closures.
 
 ## Downstream theorems built on top of `abc_textbook` (`Examples/`)
 
-All 7 files under `Examples/` (0 escape hatches, 0 `sorry`) compile cleanly via `lake build` and passed independent **Rust `nanoda 0.4.33`** verification (permitting only `[propext, Classical.choice, Quot.sound]`):
+All 7 files under `Examples/` (0 escape hatches, 0 `sorry`) compile cleanly via `lake build Examples` and passed independent **Rust `nanoda 0.4.33`** verification (permitting only `[propext, Classical.choice, Quot.sound]`):
 
 - **Diophantine & prime consequences (9 unconditional theorems; `nanoda`: 143,134 declarations, 0 errors, 34.94s, 2.47 GiB peak RSS):**
   - `Examples/FermatCatalan.lean`: `unconditional_asymptotic_flt`, `unconditional_fermat_catalan`, `unconditional_beal_finiteness`
