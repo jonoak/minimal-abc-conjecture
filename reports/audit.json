@@ -1,0 +1,50 @@
+{
+  "root": ".",
+  "files": 2535,
+  "lines": 316734,
+  "forbidden_total": 0,
+  "forbidden": {
+    "sorry": [],
+    "admit": [],
+    "axiom": [],
+    "native_decide": [],
+    "implemented_by": [],
+    "extern": [],
+    "unsafe": [],
+    "partial": [],
+    "skipKernelTC": [],
+    "addDeclWithoutChecking": [],
+    "run_cmd": [],
+    "elab": [],
+    "elab_rules": []
+  },
+  "informational": {
+    "macro": [
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/BinaryLogarithms.lean:64: macro \"log_up\" : tactic => `(tactic| repeat' with_reducible first",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/BinaryLogarithms.lean:67: macro \"log_lo\" : tactic => `(tactic| repeat' with_reducible first",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean:156: macro \"par_lin \" h:ident : tactic => `(tactic|",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean:165: macro \"par_le \" h:ident : tactic => `(tactic|",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean:167: macro \"par_up \" h:ident : tactic => `(tactic| (apply Up.mono; (· log_up); (· clear * - $h; par_lin $h)))",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Choice.lean:168: macro \"par_lo \" h:ident : tactic => `(tactic| (apply Lo.mono; (· log_lo); (· clear * - $h; par_lin $h)))",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/ComplexityBoundsCost.lean:96: macro \"par_sizes \" h:ident : tactic => `(tactic|",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Conclusion.lean:103: local macro \"par_end\" : tactic => `(tactic|",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Constants.lean:46: macro \"par_choice \" h:ident : tactic => `(tactic| (cases Choice.pw $h; cases Choice.smalls $h))",
+      "AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Parameters/Constants.lean:80: macro \"par_small \" h:ident : tactic => `(tactic|",
+      "AbcConjecture/Foundations/DiagonalArgument/Indicators.lean:80: macro \"sg_tac\" : tactic => `(tactic| (intros; repeat' first",
+      "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:39: macro \"nb\" : tactic => `(tactic| (apply le_mul_pow_of_exponent_le; (case h => nb'); omega))",
+      "AbcConjecture/Foundations/JetTheory/Bands/Refinement/Tiles.lean:43: macro \"tiles\" : tactic => `(tactic| (intros; simp only [Set.mem_ofPred_eq, Set.mem_inter_iff, Set.mem_compl_iff,",
+      "AbcConjecture/Foundations/JetTheory/Lifts/LocalPeriodicity/UniformShifts.lean:29: macro \"fun_of\" : tactic =>",
+      "AbcConjecture/Preliminaries/Tensor/SpectralMetrics/Saturation.lean:103: macro \"clo\" : tactic => `(tactic| ("
+    ],
+    "macro_rules": [
+      "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:32: macro_rules | `(tactic| pb) => `(tactic| first",
+      "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:36: macro_rules | `(tactic| nb') => `(tactic| first"
+    ],
+    "syntax": [
+      "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:31: syntax \"pb\" : tactic",
+      "AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:35: syntax \"nb'\" : tactic"
+    ]
+  },
+  "target": "abc_textbook",
+  "target_declarations": []
+}

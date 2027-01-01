@@ -1,0 +1,34 @@
+minimal-abc-conjecture
+
+This package contains material from gln (https://github.com/constantterm/gln),
+commit 9924a353b78b2920c20fdf585ae0e302d6206451, licensed under the Apache
+License, Version 2.0. The full license text is in the LICENSE file.
+
+1. Upstream files, copied verbatim from gln
+
+   AbcConjecture/          (all files)
+   LICENSE
+   lean-toolchain
+   lake-manifest.json
+
+2. Upstream file, modified
+
+   lakefile.toml           gln's file, with two lean_libs appended at the
+                           end: "VerifySlice" (roots VerifySlice and
+                           VerifyRelative) and "Examples". Nothing else is changed.
+
+3. Files added by this package (not part of gln)
+
+   VerifySlice.lean        bridge theorem abc_textbook and axiom printout
+   VerifyRelative.lean     checks and axiom printout for the relative form
+   Examples/               theorems derived from abc_textbook
+   scripts/                closure extraction and escape-hatch audit
+   reports/                generated closure and audit records
+   docs/                   documentation
+   README.md
+   NOTICE
+   .gitignore
+
+The mathematical proofs under AbcConjecture/ are gln's work. The authors of gln
+are not responsible for the files added by this package, and their inclusion
+here does not imply endorsement.
